@@ -3,6 +3,8 @@
 A web app that removes the background from any image instantly using AI.
 Built with Python (Flask) on the backend and HTML, CSS, JavaScript on the frontend.
 
+https://media.licdn.com/dms/image/v2/D5622AQHJXYr-vfIWDA/feedshare-shrink_800/B56Z6JGZ9tIoAc-/0/1780416619267?e=1782345600&v=beta&t=DXLIBVeRPxVwZI0XR8-0mdzipgU1JmkR-jKJbTuYDJA
+
 ## Features
 
 - Drag and drop or click to upload an image
